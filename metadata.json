@@ -1,0 +1,6 @@
+{
+  "name": "CHEMISTRY EXPLORER",
+  "description": "Media Pembelajaran Interaktif Kimia Kelas XI SMA/MA — Materi Hidrokarbon: Kekhasan Atom Karbon dan Senyawa Alkana oleh Muhammad Iskandar Fauzi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
